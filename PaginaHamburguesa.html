@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>La Hamburguesería - Bienvenidos</title>
+	<style>
+		:root{--bg:#fff8f0;--accent:#c0392b;--dark:#2c3e50}
+		body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:var(--dark)}
+		header{background:linear-gradient(90deg,#ffecd2,#ffd1c1);padding:24px 16px;display:flex;align-items:center;justify-content:space-between}
+		.brand{display:flex;gap:12px;align-items:center}
+		.logo{width:64px;height:64px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+		h1{margin:0;font-size:1.4rem}
+		nav a{margin-left:12px;color:var(--dark);text-decoration:none;font-weight:600}
+		main{max-width:1000px;margin:24px auto;padding:0 16px}
+		.hero{display:flex;gap:20px;align-items:center}
+		.hero img{width:320px;border-radius:12px;box-shadow:0 8px 24px rgba(44,62,80,0.12)}
+		.cta{background:var(--accent);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+		.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:18px}
+		.card{background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(44,62,80,0.06)}
+		.price{color:var(--accent);font-weight:800}
+		footer{margin:36px 0 80px;color:#555;text-align:center}
+		.tags{display:flex;gap:8px;flex-wrap:wrap}
+		@media(max-width:720px){.hero{flex-direction:column}.hero img{width:100%}}
+	</style>
+</head>
+<body>
+	<header>
+		<div class="brand">
+			<div class="logo">LH</div>
+			<div>
+				<h1>La Hamburguesería</h1>
+				<div style="font-size:0.9rem;color:#666">Hamburguesas artesanales & salsas caseras</div>
+			</div>
+		</div>
+		<nav>
+			<a href="#menu">Menú</a>
+			<a href="#ubicacion">Ubicación</a>
+			<a href="#contacto" class="cta">Ordena</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div>
+				<h2>Las mejores hamburguesas de la ciudad</h2>
+				<p>Carne 100% vacuna, pan artesanal, ingredientes frescos y salsas hechas en casa. Opciones vegetarianas y combos familiares.</p>
+				<p><a href="#menu" class="cta">Ver Menú</a></p>
+				<div class="tags" style="margin-top:10px">
+					<small>Abierto: Lun-Dom 12:00 - 23:00</small>
+				</div>
+			</div>
+			<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0f6ee3b4d5b2f5a3d1a7f6ef6b7d9a2a" alt="Hamburguesa">
+		</section>
+
+		<section id="menu">
+			<h3>Menú destacado</h3>
+			<div class="cards">
+				<article class="card">
+					<h4>La Clásica</h4>
+					<p>Carne jugosa, queso cheddar, lechuga, tomate, pickles y nuestra salsa especial.</p>
+					<div class="price">$6.99</div>
+				</article>
+
+				<article class="card">
+					<h4>BBQ Bacon</h4>
+					<p>Tocino crujiente, cebolla caramelizada y salsa BBQ casera.</p>
+					<div class="price">$8.49</div>
+				</article>
+
+				<article class="card">
+					<h4>Veggie Deluxe</h4>
+					<p>Hamburguesa de garbanzos y remolacha, aguacate y brotes frescos.</p>
+					<div class="price">$7.50</div>
+				</article>
+
+				<article class="card">
+					<h4>Combo Familiar</h4>
+					<p>4 hamburguesas + papas grandes + 2 bebidas.</p>
+					<div class="price">$24.99</div>
+				</article>
+			</div>
+		</section>
+
+		<section id="ubicacion" style="margin-top:22px">
+			<h3>Ubicación</h3>
+			<p>Calle Falsa 123, Tu Ciudad. Entregas a domicilio y para llevar.</p>
+		</section>
+
+		<section id="contacto" style="margin-top:18px">
+			<h3>Contacto y Pedidos</h3>
+			<p>Teléfono: <strong>+34 600 000 000</strong></p>
+			<p>Email: <strong>pedidos@lahamburgueseria.example</strong></p>
+			<p>O reserva por WhatsApp: <a href="https://wa.me/34600000000">Enviar mensaje</a></p>
+		</section>
+	</main>
+
+	<footer>
+		<small>&copy; 2026 La Hamburguesería — Hecho con cariño</small>
+	</footer>
+</body>
+</html>
